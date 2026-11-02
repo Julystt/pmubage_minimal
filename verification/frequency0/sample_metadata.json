@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "dataset": "pmuBAGE",
+    "repository": "https://github.com/NanpengYu/pmuBAGE",
+    "file": "/workspace/scratch/d7c95b48822e/upstream_sample/data/frequency/frequency_0.npy",
+    "file_name": "frequency_0.npy",
+    "event_index": 0,
+    "event_kind": "frequency",
+    "event_kind_origin": "directory_name",
+    "file_identity_verified_by_loader": false,
+    "original_shape": [
+      4,
+      4,
+      100,
+      600
+    ],
+    "original_dtype": "float64"
+  },
+  "derived": {
+    "layout": [
+      "pmu",
+      "time",
+      "channel"
+    ],
+    "channel_order": [
+      "P",
+      "Q",
+      "V",
+      "F"
+    ],
+    "pmu_indices": [
+      0,
+      1,
+      2
+    ],
+    "sample_start": 0,
+    "sample_stop": 600,
+    "sample_rate_hz": null,
+    "sample_rate_origin": null,
+    "preprocessing": "selection_and_axis_transpose_only"
+  },
+  "not_provided_by_source": {
+    "engineering_units": null,
+    "inverse_scaling_parameters": null,
+    "absolute_timestamps": null,
+    "bus_mapping": null
+  },
+  "simulation_required": {
+    "topology_id": null,
+    "true_switch_state": null,
+    "delayed_switch_state": null,
+    "fault_line_id": null,
+    "fault_type": null,
+    "fault_time": null,
+    "observed_buses": null
+  },
+  "has_fault_line_ground_truth": false
+}

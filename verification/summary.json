@@ -1,0 +1,56 @@
+{
+  "checked_date": "2026-11-01",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.39",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "unit_tests": {
+    "count": 11,
+    "passed": 11,
+    "log": "tests.txt"
+  },
+  "upstream_commit": "8b2498aae97ab77ca816a6a9deff89e21d0686e7",
+  "raw_files_in_archive": false,
+  "files": [
+    {
+      "relative_path": "data/frequency/frequency_0.npy",
+      "size_bytes": 7680128,
+      "sha256": "475f03a3183568fbe7bdcf36b14e68cc68fa76a3babb9dfc7f57f57b0c7ae1e4",
+      "git_blob_sha1": "986aff62606e1adadf70371fe11c50999dc2ebe1",
+      "shape": [
+        4,
+        4,
+        100,
+        600
+      ],
+      "dtype": "float64",
+      "all_events_scanned": true,
+      "all_values_finite": true,
+      "report": "frequency_0_full_report.json"
+    },
+    {
+      "relative_path": "data/voltage/voltage_0.npy",
+      "size_bytes": 38400128,
+      "sha256": "b4dde707b106d0dfce784cad6f4f7bfb151bd8bc03605dbb60d1247bc54335c1",
+      "git_blob_sha1": "43ec770bc440f417b920efe249748693874ee732",
+      "shape": [
+        20,
+        4,
+        100,
+        600
+      ],
+      "dtype": "float64",
+      "all_events_scanned": true,
+      "all_values_finite": true,
+      "report": "voltage_0_full_report.json"
+    }
+  ],
+  "integration_checks": {
+    "frequency_cli": "passed: event 0, PMU 0/1/2, sample shape (3,600,4)",
+    "voltage_cli": "passed: full file scan; event 19, PMU 0/2, samples [100,400), fs=30; sample shape (2,300,4)",
+    "example_api": "passed: raw values preserved on npz round trip",
+    "plots": "frequency and voltage PNGs visually reviewed",
+    "downloader": "voltage_0.npy downloaded by download_one.py with size and Git blob SHA verification",
+    "windows_execution": "not performed; supplied cross-platform Python code and Windows instructions"
+  }
+}

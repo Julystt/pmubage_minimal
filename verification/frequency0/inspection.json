@@ -1,0 +1,90 @@
+{
+  "file": "/workspace/scratch/d7c95b48822e/upstream_sample/data/frequency/frequency_0.npy",
+  "file_size_bytes": 7680128,
+  "shape": [
+    4,
+    4,
+    100,
+    600
+  ],
+  "dtype": "float64",
+  "event_kind": "frequency",
+  "event_kind_origin": "directory_name",
+  "scope": {
+    "event_indices": [
+      0
+    ],
+    "pmu_count": 100,
+    "samples_per_trace": 600,
+    "whole_file": false,
+    "values_scanned": 240000
+  },
+  "channels": {
+    "P": {
+      "finite_count": 60000,
+      "nan_count": 0,
+      "posinf_count": 0,
+      "neginf_count": 0,
+      "negative_count": 29923,
+      "zero_count": 0,
+      "constant_traces": 0,
+      "min": -0.08264105415716014,
+      "max": 0.11312344627226747,
+      "mean": -1.924386576016938e-19,
+      "std": 0.01408284035266098,
+      "statistics_available": true
+    },
+    "Q": {
+      "finite_count": 60000,
+      "nan_count": 0,
+      "posinf_count": 0,
+      "neginf_count": 0,
+      "negative_count": 30150,
+      "zero_count": 0,
+      "constant_traces": 0,
+      "min": -0.149068411525111,
+      "max": 0.17538961064368935,
+      "mean": 1.798191225551212e-17,
+      "std": 0.01740552001535824,
+      "statistics_available": true
+    },
+    "V": {
+      "finite_count": 60000,
+      "nan_count": 0,
+      "posinf_count": 0,
+      "neginf_count": 0,
+      "negative_count": 27807,
+      "zero_count": 0,
+      "constant_traces": 0,
+      "min": -0.10960882186403514,
+      "max": 0.06181676023058345,
+      "mean": -4.44810854816069e-16,
+      "std": 0.012949763719254909,
+      "statistics_available": true
+    },
+    "F": {
+      "finite_count": 60000,
+      "nan_count": 0,
+      "posinf_count": 0,
+      "neginf_count": 0,
+      "negative_count": 25140,
+      "zero_count": 0,
+      "constant_traces": 0,
+      "min": -2.282153073242528,
+      "max": 1.6984482336073226,
+      "mean": 1.4909839289127073e-13,
+      "std": 1.0086842390835737,
+      "statistics_available": true
+    }
+  },
+  "all_scanned_values_finite": true,
+  "has_fault_line_ground_truth": false,
+  "notes": [
+    "Only the listed events were numerically scanned; shape describes the whole file.",
+    "Statistics use finite values only; std is population std (ddof=0).",
+    "Constant means exactly equal across a complete finite 600-sample trace; it is not a fault label.",
+    "Units and physical limits are unspecified; negative values are reported, not clipped.",
+    "Event kind is a directory/user hint, not inferred from shape and not file authentication.",
+    "PMU indices are not bus IDs. No topology or fault-line ground truth is supplied."
+  ]
+}
